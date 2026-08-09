@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61", "wheel", "pybind11>=2.12"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "igdown"
+description = "Instagram profile media downloader (Python GUI + C++ performance module)"
+version = "0.1.0"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+    "PySide6>=6.6",
+    "instagrapi>=2.0",
+    "pybind11>=2.12",
+    "keyring>=24",
+    "requests>=2.31",
+    "Pillow>=10",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.setuptools]
+packages = []

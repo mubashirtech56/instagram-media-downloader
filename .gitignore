@@ -1,0 +1,50 @@
+# Ignore the virtual environment (created by build.sh / run.sh)
+.venv/
+venv/
+
+# C++ build artifacts
+build/
+src/python/app/native/*.so
+src/python/app/native/*.pyd
+src/python/app/native/*.dylib
+*.dll
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.coverage
+.coverage*
+htmlcov/
+
+# Local application data (DB, logs, thumbnails, config)
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.session
+*.session.txt
+*sessionid*_cookies.txt
+cookies.txt
+logs/
+thumbnails/
+*.log
+
+# IDE / editors
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS noise
+.DS_Store
+Thumbs.db
+
+# Packaging
+dist/
+*.whl
+*.tar.gz

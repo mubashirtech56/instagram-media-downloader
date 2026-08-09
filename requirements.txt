@@ -1,0 +1,7 @@
+PySide6>=6.6
+instagrapi>=2.0
+pybind11>=2.12
+requests>=2.31
+Pillow>=10
+cmake>=3.20 ; sys_platform != 'win32'
+cryptography>=41
